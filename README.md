@@ -1,8 +1,8 @@
-# iPod nano 7G + AirPods Pro: Fedora Installation Guide
+# iPod nano 7th gen + AirPods Pro 2nd gen: Fedora Installation Guide
 
 A beginner-friendly, real-world installation guide for enabling audio playback with modern Bluetooth earbuds on the 2012 iPod nano 7th generation.
 
-**This guide documents a successful installation of [blueth4w](https://github.com/kilo2071/blueth4w) on Fedora Linux 44, using an iPod nano 7G (A1446) running firmware 1.0.4 and Apple AirPods Pro 2.**
+**This guide documents a successful installation of [blueth4w](https://github.com/kilo2071/blueth4w) on Fedora Linux 44, using an iPod nano 7th gen (A1446) running firmware 1.0.4 and Apple AirPods Pro 2nd gen.**
 
 The purpose of this repository is to make the original project's installation process more approachable for people who are comfortable following terminal instructions but may not be familiar with firmware modification, DFU mode, or Linux development tools.
 
@@ -57,7 +57,7 @@ For a more technical explanation, see the upstream project's [HOW_IT_WORKS.md](h
 | Firmware | 1.0.4 PC, build 37A40005 |
 | Operating system | Fedora Linux 44, x86-64 |
 | Computer | MacBook Air, mid-2013 |
-| Earbuds | Apple AirPods Pro 2 |
+| Earbuds | Apple AirPods Pro 2nd generation |
 | iPod filesystem | HFS+ |
 | Connection | USB-A to Lightning data cable |
 
@@ -76,12 +76,12 @@ For the 2015 firmware 1.1.2, see [Merquice/NanoBtFix](https://github.com/Merquic
 
 Before starting, prepare:
 
-- An eligible iPod nano 7G.
+- An eligible iPod nano 7th gen.
 - Your own original Apple firmware IPSW file.
 - A Linux computer with an x86-64 processor.
 - A USB-A to Lightning data cable.
 - Sufficient free disk space for the firmware files and a full device backup (approximately 16 GB).
-- Your AirPods Pro.
+- Your AirPods Pro 2nd gen.
 
 **Important:** A stable USB connection is essential. A cable that only charges the iPod is insufficient. Avoid USB hubs and unreliable adapters.
 
@@ -472,7 +472,7 @@ This guide would not exist without the work of the original developer and the wi
 
 **[kilo2071 — blueth4w](https://github.com/kilo2071/blueth4w)**
 
-Author of the original Bluetooth firmware modification for the 2012 iPod nano 7G running firmware 1.0.4.
+Author of the original Bluetooth firmware modification for the 2012 iPod nano 7th gen running firmware 1.0.4.
 
 The project ports the A2DP timestamp correction to this firmware, makes the patch persistent across boots, and rebuilds the exploit carrier font from the device's own Helvetica.
 
@@ -481,7 +481,7 @@ The original developer also acknowledges the use of AI assistance (Claude) durin
 ### Earlier research and technical foundations
 
 - **[gabew100 — VitaBtFix](https://github.com/gabew100/VitaBtFix):** The PS Vita project that inspired investigation of the same A2DP RTP timestamp issue.
-- **[CUB3D — ipod_sun](https://github.com/CUB3D/ipod_sun):** The iPod nano 7G CFF font exploit underlying the firmware modification.
+- **[CUB3D — ipod_sun](https://github.com/CUB3D/ipod_sun):** The iPod nano 7th gen CFF font exploit underlying the firmware modification.
 - **[olievans123 — nano7-untethered](https://github.com/olievans123/nano7-untethered):** Firmware-repacking, payload, and carrier-font framework.
 - **[freemyipod — wInd3x](https://github.com/freemyipod/wInd3x):** DFU exploit, decryptor, and flashing tools.
 - **[Merquice — NanoBtFix](https://github.com/Merquice/NanoBtFix):** Independent, earlier publication of the same underlying issue for the 2015 nano firmware 1.1.2.
@@ -494,8 +494,8 @@ This repository contributes:
 
 - A beginner-friendly Fedora 44 installation walkthrough.
 - Documentation of a successful real-world installation.
-- Testing on an iPod nano 7G A1446 running firmware 1.0.4.
-- Confirmed audio playback using AirPods Pro 2.
+- Testing on an iPod nano 7th gen A1446 running firmware 1.0.4.
+- Confirmed audio playback using AirPods Pro 2nd gen.
 - Practical observations about DFU mode, USB stability, backup failures, and installer output.
 - Documentation intended to make the original project's work more accessible.
 
